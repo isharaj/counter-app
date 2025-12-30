@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(/Users/isharagunasinghe/myReact/counter-app/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
