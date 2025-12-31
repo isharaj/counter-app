@@ -1,25 +1,18 @@
 .App {
   text-align: center;
-  padding: 50px;
+  padding: 20px;
   font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 h1 {
   color: #333;
-}
-
-.counter-display {
-  background-color: #f0f0f0;
-  padding: 30px;
-  margin: 30px auto;
-  border-radius: 10px;
-  width: 200px;
-}
-
-.counter-display h2 {
-  font-size: 60px;
-  margin: 0;
-  color: #007bff;
+  margin-bottom: 30px;
 }
 
 .button-container {
